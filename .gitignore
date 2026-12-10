@@ -1,0 +1,9 @@
+# 编译产物
+bin/
+obj/
+*.pdb
+*.user
+.vs/
+# 系统
+Thumbs.db
+desktop.ini
